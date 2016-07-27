@@ -7,14 +7,14 @@ KORA-Connect is a plugin for displaying images and their associated metadata fro
 _PLACEHOLDER FOR SCREENSHOT OF MENU_
 
 For a step-by-step walkthrough of the plugin, start with the Installation and Configuration page and work through the pages in numerical order. Otherwise, you can click on any page title in the Wiki menu to see how to interact with the plugin through that section of the menu.
-
-
-
-
-
-
-
-Legal Statements:
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+**Legal Statements:**
 
 KORA Database Display and all other likeness to KORA: The Digital Repository and Publishing Platform are property of _MATRIX: Center for Digital Humanities and Social Sciences_ and _Michigan State University_.
 
