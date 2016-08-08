@@ -7,3 +7,5 @@ KORA-Connect is a plugin for displaying images and their associated metadata fro
 _PLACEHOLDER FOR SCREENSHOT OF MENU_
 
 For a step-by-step walkthrough of the plugin, start with the Installation and Configuration page and work through the pages in numerical order. Otherwise, you can click on any page title in the Wiki menu to see how to interact with the plugin through that section of the menu.
+
+![menu placeholder](https://github.com/garthsabo/kora-connect/blob/master/documentationimages/Menu.png)
